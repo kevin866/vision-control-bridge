@@ -1,0 +1,11 @@
+[project]
+name = "vision-control-bridge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+    "numpy>=1.21.6",
+    "opencv-python>=4.13.0.92",
+    "ultralytics>=8.0.145",
+]
